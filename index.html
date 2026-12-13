@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FE class | Classroom</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="app">
+  <aside class="side" id="side" aria-label="Class navigation">
+    <div class="brand"><span class="mark">FE</span><div><b>FE class</b><small>CY-202</small></div></div>
+    <nav id="nav"></nav>
+    <p class="note">Prototype with sample data</p>
+  </aside>
+  <div class="scrim" data-act="closeAll"></div>
+  <div class="main">
+    <header class="top">
+      <button class="icon menu" data-act="drawer" aria-label="Open navigation"></button>
+      <button class="search" data-act="search"><i data-i="search"></i><span>Search this class</span><kbd>Ctrl K</kbd></button>
+      <button class="btn tuffy" data-act="tuffy"><i data-i="spark"></i><span>Learn with Tuffy</span></button>
+      <button class="icon" data-act="theme" aria-label="Switch light or dark theme"><i data-i="moon"></i></button>
+      <div class="drop">
+        <button class="icon" data-act="drop" aria-label="Notifications" aria-expanded="false"><i data-i="bell"></i><em id="unread"></em></button>
+        <div class="menu-box wide" id="notes"></div>
+      </div>
+    </header>
+    <section class="head">
+      <div>
+        <h1>FE class</h1>
+        <p>B.Tech BT+MCE, Section A5 <span>RCA (DC-I)</span> <span>Dr Harimurugan</span></p>
+      </div>
+      <div class="head-actions">
+        <button class="people" data-go="community/people" aria-label="6 people in this class"><span class="stack"><b>DH</b><b>MG</b><b>AS</b></span>6 people</button>
+        <div class="drop">
+          <button class="btn" data-act="drop" aria-expanded="false">More <i data-i="chev"></i></button>
+          <div class="menu-box">
+            <button data-go="progress/leaderboard"><i data-i="trophy"></i>Leaderboard</button>
+            <button data-act="copy"><i data-i="copy"></i>Copy subject code</button>
+            <button data-act="details"><i data-i="info"></i>Class details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<nav class="bottom" id="bottom" aria-label="Main sections"></nav>
+<dialog id="modal"></dialog>
+<aside class="panel" id="panel" aria-label="Learn with Tuffy" inert></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
